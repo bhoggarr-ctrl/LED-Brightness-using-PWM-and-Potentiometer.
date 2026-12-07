@@ -1,4 +1,4 @@
-# Control-LED-Brightness-using-PWM-and-Potentiometer.
+[# Control-LED-Brightness-using-PWM-and-Potentiometer.
 ### 1. Aim
 
 To control the brightness of an LED using **Pulse Width Modulation (PWM)** by varying the output of a **potentiometer** using an Arduino board.
@@ -11,7 +11,7 @@ To control the brightness of an LED using **Pulse Width Modulation (PWM)** by va
 | 2      | LED                   |           1 |
 | 3      | Potentiometer (10 kΩ) |           1 |
 | 4      | Resistor (220 Ω)      |           1 |
-| 5      | Breadboard            |           1 |
+| 5      | Breadboard            |           1 | 
 | 6      | Jumper wires          | As required |
 | 7      | USB cable             |           1 |
 
@@ -138,3 +138,4 @@ Potentiometer: 1023 PWM: 255
 ### 9. Result
 
 Thus, the **brightness of the LED was successfully controlled using PWM and a potentiometer**. As the potentiometer was rotated, the analog input value changed and the corresponding PWM output varied, thereby changing the LED brightness.
+](https://github.com/Nerling-G/LED-Brightness-using-PWM-and-Potentiometer./tree/main)
